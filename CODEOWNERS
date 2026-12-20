@@ -1,2 +1,6 @@
 # Default owner for all files in this repository.
 * @gregr-ni @shivaCode-2 @KSharma-NI
+
+# The last matching pattern wins, so the default owners are repeated alongside @niACS.
+/Core/ @gregr-ni @shivaCode-2 @KSharma-NI @niACS
+/Providers/ @gregr-ni @shivaCode-2 @KSharma-NI @niACS
